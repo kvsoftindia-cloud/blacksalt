@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Black Rock Salt Lamp | Rs. 900</title>
+  <meta name="description" content="Bring warmth, style, and a calming glow to your space with this handcrafted black rock salt lamp for Rs. 900.">
+  <style>
+    :root {
+      --bg: #120f0d;
+      --bg-soft: #1c1714;
+      --card: rgba(255, 248, 240, 0.08);
+      --line: rgba(255, 255, 255, 0.12);
+      --text: #fdf3e8;
+      --muted: #d5c3b4;
+      --accent: #ffad4f;
+      --accent-strong: #ff7a18;
+      --accent-soft: #ffe1bf;
+      --shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+      --radius: 26px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(255, 141, 43, 0.22), transparent 32%),
+        radial-gradient(circle at 80% 20%, rgba(255, 189, 95, 0.1), transparent 24%),
+        linear-gradient(180deg, #221912 0%, #140f0c 55%, #0e0b09 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      inset: auto;
+      width: 34rem;
+      height: 34rem;
+      pointer-events: none;
+      filter: blur(60px);
+      z-index: 0;
+    }
+
+    body::before {
+      top: -10rem;
+      right: -12rem;
+      background: rgba(255, 122, 24, 0.16);
+    }
+
+    body::after {
+      left: -12rem;
+      bottom: -8rem;
+      background: rgba(255, 189, 95, 0.14);
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      padding: 22px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 16px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(10px);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+    }
+
+    .brand-mark {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-soft), var(--accent-strong));
+      box-shadow: 0 0 18px rgba(255, 141, 43, 0.65);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.02fr 0.98fr;
+      gap: 48px;
+      align-items: center;
+      padding: 26px 0 48px;
+    }
+
+    .hero-copy {
+      animation: rise 0.85s ease both;
+    }
+
+    .eyebrow {
+      color: var(--accent-soft);
+      font-size: 0.9rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      font-size: clamp(2.6rem, 5vw, 5.2rem);
+      line-height: 0.98;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+    }
+
+    .lead {
+      margin: 0 0 28px;
+      font-size: 1.08rem;
+      line-height: 1.75;
+      color: var(--muted);
+      max-width: 58ch;
+    }
+
+    .price-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 30px;
+    }
+
+    .price-pill,
+    .shipping-pill {
+      padding: 14px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+    }
+
+    .price-pill strong {
+      font-size: 1.45rem;
+      color: #fff2e0;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 0;
+      text-decoration: none;
+      cursor: pointer;
+      border-radius: 999px;
+      padding: 16px 24px;
+      font-size: 1rem;
+      font-weight: 700;
+      transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      color: #22150b;
+      background: linear-gradient(135deg, #ffd58f 0%, var(--accent) 48%, var(--accent-strong) 100%);
+      box-shadow: 0 16px 44px rgba(255, 122, 24, 0.38);
+    }
+
+    .btn-secondary {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--line);
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .trust-item {
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 0.93rem;
+      color: var(--muted);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .visual-card {
+      position: relative;
+      min-height: 620px;
+      border-radius: 34px;
+      background:
+        radial-gradient(circle at 50% 28%, rgba(255, 202, 133, 0.5), transparent 24%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      animation: rise 1s ease 0.15s both;
+    }
+
+    .visual-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 50% 70%, rgba(0, 0, 0, 0.35), transparent 28%),
+        linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.26) 100%);
+    }
+
+    .lamp-wrap {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+    }
+
+    .lamp-glow {
+      position: absolute;
+      width: 360px;
+      height: 360px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 181, 89, 0.7) 0%, rgba(255, 136, 0, 0.2) 35%, transparent 70%);
+      filter: blur(14px);
+      animation: pulse 4.2s ease-in-out infinite;
+    }
+
+    .lamp-svg {
+      position: relative;
+      width: min(90%, 480px);
+      height: auto;
+      filter: drop-shadow(0 22px 40px rgba(0, 0, 0, 0.45));
+    }
+
+    .floating-note {
+      position: absolute;
+      max-width: 220px;
+      padding: 14px 16px;
+      border-radius: 18px;
+      font-size: 0.95rem;
+      line-height: 1.45;
+      color: #fff5e7;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(17, 13, 10, 0.55);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28);
+    }
+
+    .note-top {
+      top: 28px;
+      right: 24px;
+    }
+
+    .note-bottom {
+      left: 24px;
+      bottom: 28px;
+    }
+
+    .section {
+      padding: 34px 0;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow);
+    }
+
+    .card h3,
+    .card h4 {
+      margin: 0 0 12px;
+      font-size: 1.28rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.72;
+    }
+
+    .section-title {
+      margin: 0 0 10px;
+      font-size: clamp(2rem, 3.2vw, 3rem);
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+    }
+
+    .section-copy {
+      margin: 0 0 22px;
+      color: var(--muted);
+      line-height: 1.7;
+      max-width: 65ch;
+    }
+
+    .showcase {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .mini-gallery {
+      display: grid;
+      gap: 18px;
+    }
+
+    .gallery-card {
+      min-height: 220px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ambient,
+    .detail {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+    }
+
+    .ambient::before {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 188, 96, 0.85), rgba(255, 128, 0, 0.18) 40%, transparent 70%);
+      filter: blur(10px);
+    }
+
+    .ambient::after {
+      content: "";
+      width: 110px;
+      height: 150px;
+      border-radius: 44% 56% 52% 48% / 40% 44% 56% 60%;
+      background: linear-gradient(180deg, #2d2d2d 0%, #0f0f0f 88%);
+      border: 6px solid rgba(35, 30, 24, 0.8);
+      box-shadow:
+        inset 0 0 0 12px rgba(255, 173, 79, 0.78),
+        0 14px 28px rgba(0, 0, 0, 0.42);
+      position: relative;
+      z-index: 1;
+    }
+
+    .detail::before {
+      content: "";
+      width: 72%;
+      height: 72%;
+      border-radius: 30px;
+      background:
+        radial-gradient(circle at 30% 30%, rgba(255, 194, 125, 0.9), transparent 20%),
+        radial-gradient(circle at 68% 40%, rgba(255, 130, 38, 0.75), transparent 24%),
+        radial-gradient(circle at 60% 70%, rgba(64, 64, 64, 0.9), transparent 34%),
+        linear-gradient(135deg, #292929, #121212);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: inset 0 0 42px rgba(255, 160, 70, 0.2);
+      transform: rotate(-7deg);
+    }
+
+    .spec-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .spec {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--muted);
+    }
+
+    .spec strong {
+      color: var(--text);
+    }
+
+    .cta-banner {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 18px;
+      align-items: center;
+      padding: 30px;
+    }
+
+    .faq {
+      display: grid;
+      gap: 14px;
+    }
+
+    details {
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.04);
+      padding: 18px 20px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details p {
+      margin: 12px 0 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    footer {
+      padding: 24px 0 56px;
+      color: #c6b6a9;
+      text-align: center;
+      font-size: 0.94rem;
+    }
+
+    .buy-anchor {
+      scroll-margin-top: 20px;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(0.96); opacity: 0.7; }
+      50% { transform: scale(1.06); opacity: 1; }
+    }
+
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 920px) {
+      .hero,
+      .showcase,
+      .cta-banner,
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .visual-card {
+        min-height: 520px;
+      }
+
+      .floating-note {
+        position: static;
+        margin: 14px;
+      }
+
+      .lamp-wrap {
+        padding-top: 28px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        width: min(100% - 20px, 1120px);
+      }
+
+      h1 {
+        font-size: 2.5rem;
+      }
+
+      .lead {
+        font-size: 1rem;
+      }
+
+      .card,
+      .cta-banner {
+        padding: 20px;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .cta-row {
+        display: grid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="container">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <span>Glow Stone Collection</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="container hero">
+        <div class="hero-copy">
+          <div class="eyebrow">Warm light. Bold presence.</div>
+          <h1>Black Rock Salt Lamp that turns any corner into a calm, premium space.</h1>
+          <p class="lead">
+            Crafted for people who want more than just a lamp, this black rock salt piece adds a deep natural texture,
+            a warm golden glow, and a striking statement look to your room. Perfect for bedside tables, work desks, and gifting.
+          </p>
+
+          <div class="price-row">
+            <div class="price-pill"><strong>Rs. 900</strong> only</div>
+            <div class="shipping-pill">Single-piece premium lamp</div>
+          </div>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" id="buyNowBtn" href="https://example.com/your-payment-link" target="_blank" rel="noopener noreferrer">
+              Buy Now
+            </a>
+            <a class="btn btn-secondary" href="#details">See Details</a>
+          </div>
+
+          <div class="trust-row">
+            <div class="trust-item">Elegant home decor piece</div>
+            <div class="trust-item">Warm ambient lighting</div>
+            <div class="trust-item">Gift-ready appeal</div>
+          </div>
+        </div>
+
+        <div class="visual-card">
+          <div class="floating-note note-top">Deep charcoal stone outside. Warm amber glow inside.</div>
+          <div class="lamp-wrap">
+            <div class="lamp-glow"></div>
+            <svg class="lamp-svg" viewBox="0 0 520 620" role="img" aria-label="Illustration of black rock salt lamp">
+              <defs>
+                <radialGradient id="glowInner" cx="50%" cy="44%" r="42%">
+                  <stop offset="0%" stop-color="#ffe3b2"/>
+                  <stop offset="36%" stop-color="#ffb251"/>
+                  <stop offset="74%" stop-color="#8f4714"/>
+                  <stop offset="100%" stop-color="#202020"/>
+                </radialGradient>
+                <linearGradient id="baseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#594231"/>
+                  <stop offset="100%" stop-color="#281b12"/>
+                </linearGradient>
+              </defs>
+              <ellipse cx="260" cy="544" rx="148" ry="28" fill="rgba(0,0,0,0.38)"/>
+              <path d="M185 112
+                       C124 165, 113 238, 133 315
+                       C152 392, 182 437, 206 486
+                       C224 522, 300 531, 328 507
+                       C368 471, 394 417, 403 343
+                       C414 254, 400 174, 347 124
+                       C307 86, 223 77, 185 112Z"
+                    fill="url(#glowInner)"
+                    stroke="#2f241c"
+                    stroke-width="10"/>
+              <path d="M202 132
+                       C173 169, 164 203, 171 250
+                       C176 285, 197 331, 222 364
+                       C251 401, 315 394, 337 353
+                       C358 313, 362 267, 355 220
+                       C347 168, 322 130, 285 118
+                       C247 106, 222 108, 202 132Z"
+                    fill="rgba(255,227,180,0.22)"/>
+              <path d="M212 78
+                       C229 58, 290 48, 322 62
+                       C342 70, 364 92, 360 112
+                       C355 137, 326 128, 306 130
+                       C275 131, 241 142, 223 128
+                       C205 116, 198 97, 212 78Z"
+                    fill="#1f1f1f"
+                    opacity="0.88"/>
+              <path d="M198 96
+                       C226 112, 292 110, 342 97"
+                    fill="none"
+                    stroke="rgba(255,255,255,0.08)"
+                    stroke-width="8"
+                    stroke-linecap="round"/>
+              <path d="M170 274 C198 256, 226 253, 254 270" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="12" stroke-linecap="round"/>
+              <path d="M257 203 C286 178, 316 174, 340 190" fill="none" stroke="rgba(255,255,255,0.11)" stroke-width="10" stroke-linecap="round"/>
+              <path d="M198 507
+                       L334 507
+                       C343 507, 348 511, 351 519
+                       L360 543
+                       C362 549, 357 556, 350 556
+                       L180 556
+                       C173 556, 168 549, 170 543
+                       L179 519
+                       C182 511, 189 507, 198 507Z"
+                    fill="url(#baseGrad)"
+                    stroke="#1d140f"
+                    stroke-width="6"/>
+              <rect x="218" y="534" width="84" height="10" rx="5" fill="rgba(255,255,255,0.08)"/>
+            </svg>
+          </div>
+          <div class="floating-note note-bottom">A striking decor piece for bedrooms, living rooms, work desks, and gifting.</div>
+        </div>
+      </section>
+
+      <section class="section" id="details">
+        <div class="container">
+          <h2 class="section-title">Why this lamp stands out</h2>
+          <p class="section-copy">
+            This isn’t a basic decorative bulb. The black salt finish gives it a more luxurious, modern character while the inner amber light keeps the mood soft and inviting.
+          </p>
+          <div class="grid-3">
+            <article class="card">
+              <h3>Premium Visual Appeal</h3>
+              <p>The dark mineral look makes it feel richer and more sophisticated than standard pink salt lamps.</p>
+            </article>
+            <article class="card">
+              <h3>Instant Mood Lighting</h3>
+              <p>Add a warm glow to your room during evenings, relaxation time, or while hosting guests at home.</p>
+            </article>
+            <article class="card">
+              <h3>Perfect Gift Choice</h3>
+              <p>A thoughtful option for birthdays, housewarmings, festive gifting, or anyone who loves aesthetic decor.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container showcase">
+          <div class="card gallery-card">
+            <h3>Designed to look beautiful on display</h3>
+            <p>
+              The shape, texture, and glow are all chosen to make this lamp feel like a statement object, even when it is switched off.
+            </p>
+            <div class="ambient" aria-hidden="true"></div>
+          </div>
+          <div class="mini-gallery">
+            <div class="card gallery-card">
+              <h4>Close-up Texture Feel</h4>
+              <p>Natural stone-inspired finish with a warm light core.</p>
+              <div class="detail" aria-hidden="true"></div>
+            </div>
+            <div class="card">
+              <h4>Product Snapshot</h4>
+              <p>Simple, stylish, and easy to place in modern or traditional interiors.</p>
+              <div class="spec-list">
+                <div class="spec"><span>Price</span><strong>Rs. 900</strong></div>
+                <div class="spec"><span>Style</span><strong>Black rock salt lamp</strong></div>
+                <div class="spec"><span>Best for</span><strong>Home decor and gifting</strong></div>
+                <div class="spec"><span>Placement</span><strong>Desk, bedside, shelf</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section buy-anchor" id="buy">
+        <div class="container card cta-banner">
+          <div>
+            <div class="eyebrow">Limited price</div>
+            <h2 class="section-title">Take this black rock salt lamp home for Rs. 900</h2>
+            <p class="section-copy">
+              Add your payment link to the button below and start selling instantly from this page. The layout is ready for direct sharing on WhatsApp, Instagram bio links, or customer chats.
+            </p>
+          </div>
+          <div>
+            <a class="btn btn-primary" href="https://example.com/your-payment-link" target="_blank" rel="noopener noreferrer">
+              Pay Rs. 900
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Frequently asked questions</h2>
+          <div class="faq">
+            <details open>
+              <summary>What should I change before using this page?</summary>
+              <p>Replace the sample payment URL in the Buy Now buttons with your own payment page, UPI payment link, Razorpay link, or checkout link.</p>
+            </details>
+            <details>
+              <summary>Can I share this page directly with customers?</summary>
+              <p>Yes. Once you host this HTML file online, you can send the page link anywhere and customers can click straight through to your payment link.</p>
+            </details>
+            <details>
+              <summary>Can product photos be added later?</summary>
+              <p>Yes. This page already includes premium built-in artwork, and you can later replace those visuals with real product photos if you want.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        Black Rock Salt Lamp • Single Page Sales Landing Page • Ready for your payment link
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const PAYMENT_LINK = "https://example.com/your-payment-link";
+
+    document.querySelectorAll('a[href="https://example.com/your-payment-link"]').forEach((link) => {
+      link.href = PAYMENT_LINK;
+    });
+  </script>
+</body>
+</html>
